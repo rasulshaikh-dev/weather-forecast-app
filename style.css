@@ -1,0 +1,68 @@
+
+body {
+  background: linear-gradient(135deg, #6a8fd8, #7b3fe4);
+  font-family: sans-serif;
+}
+
+/* Glass */
+.glass-card {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(25px);
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+  transition: 0.4s;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Input */
+input {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+button {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 14px 20px;
+  border-radius: 12px;
+  color: white;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Error */
+#error {
+  color: #ffb4b4;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; }
+}
+
+#weatherBox {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes shake {
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(-5px)}
+  75%{transform:translateX(5px)}
+}
+
+.shake {
+  animation: shake 0.3s;
+}
+
